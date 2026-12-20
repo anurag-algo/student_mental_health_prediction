@@ -2,6 +2,8 @@
 
 Full-stack web application that predicts a student's mental health score (1–10 scale) from social media usage, phone habits, sleep, physical activity, study hours, and stress level using a trained scikit-learn Random Forest pipeline.
 
+**Live Demo:** https://student-mental-health-prediction-mu.vercel.app/
+
 > Disclaimer: Predictions are educational estimates based on historical survey data and are not a medical diagnosis.
 
 ## Project Structure
