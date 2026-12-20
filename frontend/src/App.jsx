@@ -137,8 +137,20 @@ function App() {
       </main>
 
       <footer className="footer">
-        Educational ML demo — predictions are informational estimates and not a
-        medical diagnosis.
+        <p className="footer-note">
+          Educational ML demo — predictions are informational estimates and not
+          a medical diagnosis.
+        </p>
+        <p className="footer-credit">
+          &copy; {new Date().getFullYear()} Created by{" "}
+          <a
+            href="https://www.linkedin.com/in/anurag-prajapati--"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Anurag Prajapati
+          </a>
+        </p>
       </footer>
     </div>
   );

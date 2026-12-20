@@ -132,7 +132,7 @@ function PredictionForm({
               id="avg_daily_usage_hours"
               type="range"
               min="0"
-              max="12"
+              max="24"
               step="0.1"
               value={values.avg_daily_usage_hours}
               onChange={handleNumber("avg_daily_usage_hours", parseFloat)}
@@ -171,7 +171,7 @@ function PredictionForm({
               id="study_hours"
               type="range"
               min="0"
-              max="12"
+              max="24"
               step="0.1"
               value={values.study_hours}
               onChange={handleNumber("study_hours", parseFloat)}
@@ -191,7 +191,7 @@ function PredictionForm({
               id="physical_activity_hours"
               type="range"
               min="0"
-              max="6"
+              max="24"
               step="0.1"
               value={values.physical_activity_hours}
               onChange={handleNumber("physical_activity_hours", parseFloat)}
@@ -208,8 +208,8 @@ function PredictionForm({
             <input
               id="sleep_hours_per_night"
               type="range"
-              min="3"
-              max="12"
+              min="0"
+              max="24"
               step="0.1"
               value={values.sleep_hours_per_night}
               onChange={handleNumber("sleep_hours_per_night", parseFloat)}
